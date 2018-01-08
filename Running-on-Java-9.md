@@ -10,3 +10,5 @@ To use this library successfully with Java 9's HttpClient, add the following to 
 ```
 
 This will allow the library to access the internal ```setSystemHeader``` via reflection.
+
+We've already filed a bug with Oracle, and it's been acknowledged [here](https://bugs.java.com/view_bug.do?bug_id=JDK-8194729).
